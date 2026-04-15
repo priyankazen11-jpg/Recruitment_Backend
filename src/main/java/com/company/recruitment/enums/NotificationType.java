@@ -1,0 +1,16 @@
+package com.company.recruitment.enums;
+
+public enum NotificationType {
+    APPLICATION,
+    APPLICATION_RECEIVED,
+    APPLICATION_UPDATE,
+    APPLICATION_STATUS_CHANGED,
+    INTERVIEW,
+    INTERVIEW_SCHEDULED,
+    INTERVIEW_UPDATED,
+    JOB_PUBLISHED,
+    OFFER_EXTENDED,
+    STATUS_CHANGE,
+    SYSTEM,
+    GENERAL
+}
